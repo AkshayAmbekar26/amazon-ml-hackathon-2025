@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+torch>=2.0
+torchvision
+torchaudio
+transformers
+timm
+accelerate
+bitsandbytes
+requests
+Pillow
+tqdm
